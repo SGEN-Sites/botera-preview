@@ -1,0 +1,22 @@
+{
+ "deployment": {
+  "id": "unified",
+  "mode": "unified",
+  "states": [
+   "ma",
+   "nj"
+  ],
+  "siteName": "Botera",
+  "domain": null,
+  "noindex": true,
+  "note": "One Botera website for Massachusetts and New Jersey. Preview build: noindex, no canonical domain. For production set domain (e.g. https://botera.com) and noindex false; the build then writes canonicals, sitemap.xml and the 301 maps from both legacy domains."
+ },
+ "pages": 943,
+ "forwards": 0,
+ "unmappedLegacy": {
+  "ma": [],
+  "nj": [
+   "/cannabinoids/thca-δ9-tetrahydrocannabinolic-acid/"
+  ]
+ }
+}
