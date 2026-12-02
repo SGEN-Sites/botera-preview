@@ -10,8 +10,9 @@
 @font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 480 600; font-display: swap; src: url('../assets/fonts/fraunces-italic.woff2') format('woff2'); }
 @font-face { font-family: 'Albert Sans'; font-style: normal; font-weight: 100 900; font-display: swap; src: url('../assets/fonts/albert-sans.woff2') format('woff2'); }
 /* metric-matched fallbacks keep layout still while the web fonts arrive */
-@font-face { font-family: 'Fraunces-fb'; src: local('Georgia'); size-adjust: 104%; ascent-override: 92%; descent-override: 24%; }
-@font-face { font-family: 'Albert-fb'; src: local('Arial'); size-adjust: 97%; ascent-override: 98%; descent-override: 26%; }
+@font-face { font-family: 'Fraunces-fb'; src: local('Georgia'); font-style: normal; font-weight: 100 900; size-adjust: 90%; ascent-override: 108.7%; descent-override: 28.3%; line-gap-override: 0%; }
+@font-face { font-family: 'Fraunces-fb'; src: local('Georgia Italic'), local('Georgia-Italic'); font-style: italic; font-weight: 100 900; size-adjust: 80.5%; ascent-override: 121.5%; descent-override: 31.7%; line-gap-override: 0%; }
+@font-face { font-family: 'Albert-fb'; src: local('Arial'), local('ArialMT'); font-weight: 100 900; size-adjust: 103%; ascent-override: 92.2%; descent-override: 24.3%; line-gap-override: 0%; }
 
 :root {
   --pine-950: #101a17; --pine-900: #14211e; --pine-800: #1b2c28; --pine-700: #243a35; --pine: #324b46; --pine-500: #4b6761; --sage: #93a89e; --sage-200: #cfd9d2;
