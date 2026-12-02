@@ -103,6 +103,7 @@
     });
     no && no.addEventListener('click', function () { gate.classList.add('denied'); });
   } else if (gate) { gate.hidden = true; }
+  if (!gate) html.classList.remove('lock');
 
   // ------------------------------------------------------------ header, mega menus (kept inside the header and the screen), panels
   var hdr = $('#hdr');
